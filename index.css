@@ -1,0 +1,186 @@
+/* -- index page CSS properties -- */
+
+/* MAIN FONT */
+@font-face {
+    font-family: "Nexa";
+    src: url("/fonts/Nexa-ExtraLight.ttf");
+    font-weight: 200;
+}
+
+@font-face {
+    font-family: "Nexa-Heavy";
+    src: url("/fonts/Nexa-Heavy.ttf");
+    font-weight: 800;
+}
+
+
+/* MAIN PROPERTIES */
+html {
+    background-color: rgb(44, 44, 44);
+    font-family: Nexa;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    margin: 0;
+    min-height: 100dvh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+header svg {
+    cursor: pointer;
+    color: rgb(255, 255, 255);
+    height: 3dvh;
+    width: auto;
+}
+
+header {
+    position: fixed;
+    top: 3dvh;
+    right: 3dvh;
+}
+
+/* CARD PROPERTIES */
+.cardContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 2dvh;
+}
+
+.card {
+    position: relative;
+
+    cursor: pointer;
+
+    border-radius: 4dvh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 25dvh;
+    height: 25dvh;
+
+    gap: 3dvh;
+
+    border-width: 0.3dvh;
+    border-style: solid;
+    border-color: rgba(255, 255, 255, 0.185);
+    background-color: rgb(59, 59, 59);
+
+    font-size: 25px;
+
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.card:hover {
+    border-color: rgba(255, 255, 255, 0.753);
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 35%;
+    height: 35%;
+}
+
+.card h2 {
+    color: white;
+    margin: 0;
+}
+
+/* EDIT OVERLAY PROPERTIES */
+.editOverlay {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: rgba(0, 0, 0, 0.671);
+
+    border-radius: inherit;
+
+    z-index: 2;
+
+    cursor: default;
+}
+
+.editOverlay button {
+    margin: 0;
+
+    font-size: 2dvh;
+
+    border-style: solid;
+    border-color: white;
+    border-radius: 20dvh;
+    border-width: 0.2dvh;
+
+    padding-top: 0.5dvh;
+    padding-bottom: 0.5dvh;
+    padding-left: 2dvh;
+    padding-right: 2dvh;
+
+    cursor: pointer;
+}
+
+
+/* CARD EDITOR PROPERTIES */
+.cardEditor {
+    position: fixed;
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    z-index: 1000;
+
+    width: 50dvh;
+    min-height: 50dvh;
+
+    background-color: rgb(44, 44, 44);
+
+    border: 0.2dvh solid white;
+    border-radius: 2dvh;
+}
+
+.cardEditor div {
+    margin: 2dvh;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.editor-header h2, .editor-input p, .editor-input input {
+    margin: 0;
+}
+
+.cardEditor button {
+    width: 45%;
+    height: 5dvh;
+    cursor: pointer;
+    
+}
+
+.editor-input input{
+    width: 80%;
+    height: 3dvh;
+}
+
+.editor-input p, .editor-header h2{
+    color: white;
+}
+
