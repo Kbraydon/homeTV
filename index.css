@@ -16,7 +16,7 @@
 
 /* MAIN PROPERTIES */
 html {
-    background-color: rgb(44, 44, 44);
+    background-color: rgb(255, 255, 255);
     font-family: Nexa;
 }
 
@@ -56,44 +56,51 @@ header {
 }
 
 .card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.card div{
     position: relative;
 
     cursor: pointer;
 
-    border-radius: 4dvh;
+    border-radius: 3dvh;
 
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
 
-    width: 25dvh;
-    height: 25dvh;
+    width: 12dvh;
+    height: 12dvh;
 
     gap: 3dvh;
 
     border-width: 0.3dvh;
     border-style: solid;
-    border-color: rgba(255, 255, 255, 0.185);
-    background-color: rgb(59, 59, 59);
+    border-color: rgba(134, 134, 134, 0.583);
+    background-color: rgba(255, 255, 255, 0.119);
 
     font-size: 25px;
-
-    transition: border-color 0.2s ease, transform 0.2s ease;
 }
 
 .card:hover {
-    border-color: rgba(255, 255, 255, 0.753);
-    transform: scale(1.05);
+    border-color: rgba(134, 134, 134, 0.302);
+    transform: scale(1.03);
 }
 
 .card img {
-    width: 35%;
-    height: 35%;
+    width: 50%;
+    height: 50%;
 }
 
 .card h2 {
-    color: white;
+    justify-content: center;
+    color: rgb(114, 114, 114);
     margin: 0;
 }
 
@@ -168,11 +175,14 @@ header {
     margin: 0;
 }
 
+.edit-icon{
+    color: rgb(136, 136, 128);
+}
+
 .cardEditor button {
     width: 45%;
     height: 5dvh;
-    cursor: pointer;
-    
+    cursor: pointer;    
 }
 
 .editor-input input{

@@ -11,14 +11,14 @@
 const cards = [
     {
         name: "Flixtor",
-        url: "https://flixtor.to/home",
+        url: "https://flixtor.to/",
         icon: "https://flixtor.to/favicon.ico",
         count: "1"
 
     },
     {
         name: "SportsTV",
-        url: "https://ntv.cx/matches/kobra",
+        url: "https://ntv.cx/",
         icon: "https://ntv.cx/assets/img/icons/favicon.ico",
         count: "2"
     },
@@ -35,7 +35,9 @@ cards.forEach(card => {
 
     cardDiv.innerHTML = `
         <a href="${card.url}" class="card card${card.count}">
-            <img src="${card.icon}" alt="${card.name}">
+            <div>
+                <img src="${card.icon}" alt="${card.name}">
+            </div>
             <h2>${card.name}</h2>
         </a>
     `;
