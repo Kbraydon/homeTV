@@ -34,7 +34,7 @@ cards.forEach(card => {
     const cardDiv = document.createElement("div");
 
     cardDiv.innerHTML = `
-        <a href="${card.url}" class="card card${card.count}">
+        <a href="${card.url}" rel="noreferrer noopener" class="card card${card.count}">
             <div>
                 <img src="${card.icon}" alt="${card.name}">
             </div>
